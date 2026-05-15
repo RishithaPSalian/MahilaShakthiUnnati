@@ -1,0 +1,34 @@
+# Built artifacts
+**/build/
+*.apk
+*.aab
+*.dex
+
+# Gradle
+.gradle/
+build/
+gradle-wrapper.jar
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+/captures/
+.externalNativeBuild/
+.cxx/
+navigationEditor.xml
+workspace.xml
+
+# Logs and dumps
+*.log
+*.hprof
+.kotlin/
+**/.kotlin/
+
+# OS generated files
+.DS_Store
+Thumbs.db
